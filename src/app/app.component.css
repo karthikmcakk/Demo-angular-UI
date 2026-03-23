@@ -1,0 +1,47 @@
+/* Navbar */
+.nav-container {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #fff;
+  padding: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.nav-link-custom {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+/* Main Content */
+.main-content {
+  margin-top: 60px;
+}
+
+/* Hero */
+.hero {
+  background: #007bff;
+  padding: 100px 20px;
+}
+
+/* Services */
+.services {
+  background: #f8f9fa;
+  padding: 50px 20px;
+}
+.services .row {
+  display: flex;
+  justify-content: space-around;
+}
+
+/* Contact */
+.contact {
+  background: #fff;
+  padding: 50px 20px;
+}
+
+/* Footer */
+.footer {
+  background: #333;
+  color: white;
+}
